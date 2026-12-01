@@ -1,9 +1,7 @@
-# ai_lawyer package
+# AI Lawyer Package
 
-The project overview, run steps, results and limits are in the top-level
-[`README.md`](../README.md) and [`SUBMISSION_NOTES.md`](../SUBMISSION_NOTES.md).
-The build log with every task, command and result is [`PROGRESS.md`](PROGRESS.md).
+See the [project README](../README.md) for architecture, setup and usage.
 
-The earlier version of this file described the fixture-only stage (no real law,
-real mode blocked); that stage is over. Its history is kept in git and in
-`docs/PROJECT_STATUS.md` / `docs/FINAL_REPORT.md` (both marked superseded).
+See [Submission Notes](../SUBMISSION_NOTES.md) for evaluation results, engineering decisions and limitations.
+
+Historical development documentation is preserved in the [original project snapshot](https://github.com/mrityunjaykamlapuri007-coder/AI---Lawyer/tree/cbb1cbfa12a98e0bb21d518320e65745ca331d8d).

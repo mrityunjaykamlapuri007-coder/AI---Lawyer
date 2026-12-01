@@ -182,5 +182,7 @@ ai_lawyer/
   evaluation/     datasets, runners, metrics, raw outputs
   tools/          check_remote, llm_smoke
 kaggle/           model-serving notebook and embedding server
-docs/agent/       specifications this project was built from
+docs/             final solution document
 ```
+
+Historical development specifications are preserved in the [original project snapshot](https://github.com/mrityunjaykamlapuri007-coder/AI---Lawyer/tree/cbb1cbfa12a98e0bb21d518320e65745ca331d8d). The project was developed with AI assistance, including ChatGPT and Claude Code.

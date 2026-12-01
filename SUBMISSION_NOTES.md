@@ -144,7 +144,7 @@ Where it got it wrong (pick one for the doc):
   (`casperhansen/llama-3.1-8b-instruct-awq`); a Hugging Face API check showed it does not exist.
   The single-GPU route would have failed on Kaggle. Fixed in commit `67f1c5a`.
 - **OCR misread.** The first OCR engine read "(iii)" as "(ii)" and silently dropped lines; switched to
-  Tesseract (`PROGRESS.md`, Stage 1.2).
+  Tesseract ([historical progress log](https://github.com/mrityunjaykamlapuri007-coder/AI---Lawyer/blob/cbb1cbfa12a98e0bb21d518320e65745ca331d8d/ai_lawyer/PROGRESS.md), Stage 1.2).
 - **Law stored with a signature.** A verified provision included the signatory's name and the digital
   signature stamp as if it were law; caught by a cross-check against a second official copy.
 - **Silent fake embedder.** Real mode quietly fell back to a test embedder; now refused.
