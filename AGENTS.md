@@ -3,7 +3,7 @@
 Project: AI Consumer Refund Dispute Assistant for India (Kuku assignment, Problem 2).
 
 ## Documentation
-Read README.md and SUBMISSION_NOTES.md for the current implementation. Historical specifications are available in the [original snapshot](https://github.com/mrityunjaykamlapuri007-coder/AI---Lawyer/tree/cbb1cbfa12a98e0bb21d518320e65745ca331d8d).
+Read README.md for the current implementation. Historical specifications are available in the [original snapshot](https://github.com/mrityunjaykamlapuri007-coder/AI---Lawyer/tree/cbb1cbfa12a98e0bb21d518320e65745ca331d8d).
 
 ## Hard rules
 - Never write legal text, section numbers, deadlines, fees, case names or URLs from memory. Real law comes only from `ai_lawyer/legal_corpus/provisions.json` supplied by the user. Tests use the fake fixture corpus.

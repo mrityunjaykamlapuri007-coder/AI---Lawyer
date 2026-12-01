@@ -71,7 +71,7 @@ dozen conversations. They were not re-scored on the real-case set before the dea
 changes, a refund case takes about 45 seconds; greetings, off-topic messages and unusable files take
 2 to 4 seconds.
 
-Failures and limitations are documented in [`SUBMISSION_NOTES.md`](SUBMISSION_NOTES.md).
+Detailed experimental failures and limitations are documented in the [evaluation report](https://github.com/mrityunjaykamlapuri007-coder/AI---Lawyer/blob/ab2505d4bc2de3c3c8f7de88021f902808fac06f/SUBMISSION_NOTES.md).
 
 ## Safeguards against invented law
 
@@ -147,7 +147,7 @@ The model is selected in `.env` only (see `.env.example`); no code change is nee
   `real_behavior_holdout/`, `real_retrieval/`, `demo/` (end-to-end API transcript),
   `llm_calls.jsonl` (every model call), `llm_failures.jsonl` and `cost_summary_*.json`.
 
-Results and failures are discussed in [`SUBMISSION_NOTES.md`](SUBMISSION_NOTES.md).
+See the [detailed evaluation report](https://github.com/mrityunjaykamlapuri007-coder/AI---Lawyer/blob/ab2505d4bc2de3c3c8f7de88021f902808fac06f/SUBMISSION_NOTES.md).
 
 ## Scope and limitations
 
@@ -186,3 +186,12 @@ docs/             final solution document
 ```
 
 Historical development specifications are preserved in the [original project snapshot](https://github.com/mrityunjaykamlapuri007-coder/AI---Lawyer/tree/cbb1cbfa12a98e0bb21d518320e65745ca331d8d). The project was developed with AI assistance, including ChatGPT and Claude Code.
+
+## Engineering decisions and evaluation limitations
+
+- ChatGPT and Claude assisted with architecture planning.
+- Claude Code assisted with implementation and testing.
+- The deterministic rules represent product decisions, not legal truth.
+- Hybrid retrieval achieved recall@10 of 0.57, precision@10 of 0.12 and recall@20 of 0.95 on machine-derived labels.
+- Known failures include incorrect fact extraction, date conflicts, scope misclassification and temporary GPU connectivity failures.
+- Earlier experiments, failures and development decisions are preserved in the historical evaluation report and Git history.
